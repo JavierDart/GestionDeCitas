@@ -1,0 +1,36 @@
+<ContentPage
+    x:Class="GestionCitasApp.Views.HomePage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Inicio">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="30" Spacing="25">
+
+            <Label 
+                Text="Tattoo Studio"
+                FontSize="32"
+                HorizontalOptions="Center"
+                FontAttributes="Bold"/>
+
+            <Label 
+                Text="Reserva tu cita o explora nuestros tatuajes"
+                FontSize="16"
+                HorizontalOptions="Center"
+                HorizontalTextAlignment="Center"
+                TextColor="Gray"/>
+
+            <Button
+                Text="Ver tatuajes"
+                HeightRequest="50"
+                Clicked="OnTattoosClicked"/>
+
+            <Button
+                Text="Pedir cita"
+                HeightRequest="50"
+                Clicked="OnBookingClicked"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
